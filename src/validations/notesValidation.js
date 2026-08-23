@@ -16,7 +16,7 @@ const objectIdValidator = (value, helpers) => {
 
 export const noteIdSchema = {
   [Segments.PARAMS]: Joi.object({
-    noteId: Joi.string().custom(objectIdValidator),
+    noteId: Joi.string().custom(objectIdValidator).required(),
   }),
 };
 
